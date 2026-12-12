@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel ="stylesheet" type="text/css" href="style.css">
+</head>
+<body>
+   <div id="quiz-container">
+    <h1>🧠 JavaScript Quiz</h1>
+    <div id="progress-bar">
+        <div id="progress"></div>
+    </div>
+    <p id="question"></p>
+    <ul id="options"></ul>
+    <button id="nxt-btn" disabled>Next</button>
+   </div> 
+   <div id="review-container" style="display: none;">
+    <h2>📋 Quiz Review</h2>
+    <ul id="review-list"></ul>
+    <button id="restart-btn">Restart Quiz</button>
+   </div>
+   <div id="leaderboard-container" style="display:none;">
+    <h2>🏆 Leaderboard</h2>
+    <table id="leaderboard">
+        <thead>
+            <tr>
+                <th>Rank</th>
+                <th>Name</th>
+                <th>Score</th>
+                <th>Category</th>
+                <th>Difficulty</th>
+            </tr>
+        </thead>
+        <tbody></tbody>
+    </table>
+   </div>
+   <script src="script.js"></script>
+</body>
+</html>
