@@ -2,28 +2,156 @@
 const quizData = [
     {
         question: "What does DOM stand for?",
-        options: [
-            "Document Object Model",
-            "Data Object Model",
-            "Digital Ordered Map"
-        ],
+        options: ["Document Object Model", "Data Object Model", "Digital Ordered Map"],
         answer: "Document Object Model"
     },
     {
-        question: "Which keyword declares a constant variable in JavaScript?",
+        question: "Which keyword declares a constant variable?",
         options: ["var", "let", "const"],
         answer: "const"
     },
     {
         question: "What does JSON stand for?",
-        options: [
-            "JavaScript Object Notation",
-            "Java Standard Output Notation",
-            "Java Source Object Name"
-        ],
+        options: ["JavaScript Object Notation", "Java Standard Output Notation", "Java Source Object Name"],
         answer: "JavaScript Object Notation"
+    },
+    {
+        question: "Which company developed JavaScript?",
+        options: ["Microsoft", "Netscape", "Google"],
+        answer: "Netscape"
+    },
+    {
+        question: "Which symbol is used for single-line comments?",
+        options: ["<!-- -->", "//", "/* */"],
+        answer: "//"
+    },
+    {
+        question: "Which method prints output in the browser console?",
+        options: ["console.log()", "print()", "document.write()"],
+        answer: "console.log()"
+    },
+    {
+        question: "Which of these is NOT a primitive data type?",
+        options: ["String", "Boolean", "Object"],
+        answer: "Object"
+    },
+    {
+        question: "What is the result of typeof 'Hello'?",
+        options: ["text", "string", "character"],
+        answer: "string"
+    },
+    {
+        question: "Which operator checks both value and data type?",
+        options: ["==", "===", "="],
+        answer: "==="
+    },
+    {
+        question: "What is the output of 5 + '5'?",
+        options: ["10", "55", "Error"],
+        answer: "55"
+    },
+    {
+        question: "Which loop executes at least once?",
+        options: ["for", "while", "do...while"],
+        answer: "do...while"
+    },
+    {
+        question: "Which keyword is used to define a function?",
+        options: ["function", "define", "func"],
+        answer: "function"
+    },
+    {
+        question: "What does NaN stand for?",
+        options: ["Not a Number", "New and Null", "Negative Number"],
+        answer: "Not a Number"
+    },
+    {
+        question: "Which method converts a JSON string into a JavaScript object?",
+        options: ["JSON.stringify()", "JSON.parse()", "JSON.convert()"],
+        answer: "JSON.parse()"
+    },
+    {
+        question: "Which method converts a JavaScript object into a JSON string?",
+        options: ["JSON.parse()", "JSON.stringify()", "JSON.object()"],
+        answer: "JSON.stringify()"
+    },
+    {
+        question: "What is the index of the first element in an array?",
+        options: ["0", "1", "-1"],
+        answer: "0"
+    },
+    {
+        question: "Which method adds an element to the end of an array?",
+        options: ["pop()", "push()", "shift()"],
+        answer: "push()"
+    },
+    {
+        question: "Which method removes the last element of an array?",
+        options: ["pop()", "push()", "unshift()"],
+        answer: "pop()"
+    },
+    {
+        question: "Which method adds an element to the beginning of an array?",
+        options: ["push()", "pop()", "unshift()"],
+        answer: "unshift()"
+    },
+    {
+        question: "Which method creates a new array by transforming elements?",
+        options: ["map()", "filter()", "forEach()"],
+        answer: "map()"
+    },
+    {
+        question: "Which method returns elements that match a condition?",
+        options: ["map()", "filter()", "reduce()"],
+        answer: "filter()"
+    },
+    {
+        question: "Which method executes a function for each array element?",
+        options: ["forEach()", "find()", "join()"],
+        answer: "forEach()"
+    },
+    {
+        question: "What does the spread operator look like?",
+        options: ["...", "***", "&&"],
+        answer: "..."
+    },
+    {
+        question: "Which keyword handles errors in JavaScript?",
+        options: ["try...catch", "if...else", "switch"],
+        answer: "try...catch"
+    },
+    {
+        question: "What is an arrow function?",
+        options: ["A function using =>", "A function using ->", "A function using =="],
+        answer: "A function using =>"
+    },
+    {
+        question: "What does addEventListener() do?",
+        options: ["Adds CSS", "Attaches an event handler", "Creates an HTML element"],
+        answer: "Attaches an event handler"
+    },
+    {
+        question: "Which method selects an element using its ID?",
+        options: ["getElementById()", "querySelectorAll()", "getElementsByClassName()"],
+        answer: "getElementById()"
+    },
+    {
+        question: "What does setTimeout() do?",
+        options: ["Repeats code forever", "Executes code after a delay", "Stops JavaScript"],
+        answer: "Executes code after a delay"
+    },
+    {
+        question: "What is a Promise used for?",
+        options: ["Handling asynchronous operations", "Styling HTML", "Declaring variables"],
+        answer: "Handling asynchronous operations"
+    },
+    {
+        question: "Which keyword is used to wait for a Promise?",
+        options: ["wait", "async", "await"],
+        answer: "await"
     }
 ];
+
 
 let currentQuestion = 0;
 let score = 0;
